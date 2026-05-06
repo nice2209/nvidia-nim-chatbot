@@ -1,6 +1,0 @@
-{"t":0,"agent":"system","event":"skill_invoked","skill_name":"update-config"}
-{"t":0,"agent":"a010714","agent_type":"unknown","event":"agent_stop","success":true}
-{"t":0,"agent":"a87d490","agent_type":"unknown","event":"agent_stop","success":true}
-{"t":0,"agent":"a639a4b","agent_type":"unknown","event":"agent_stop","success":true}
-{"t":0,"agent":"a733cc0","agent_type":"unknown","event":"agent_stop","success":true}
-{"t":0,"agent":"a7aca50","agent_type":"unknown","event":"agent_stop","success":true}
